@@ -1,0 +1,43 @@
+# Compiled Odin executables and libraries
+*.exe
+*.bin
+*.out
+*.app
+*.so
+*.dylib
+*.dll
+*.lib
+*.a
+
+# Intermediate object and debug files
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.dSYM/
+
+# Compiled Vulkan shaders (SPIR-V)
+# Keep your .vert, .frag, .comp, or .glsl source files, ignore the compiled output
+*.spv
+
+# Build and output folders
+build/
+bin/
+out/
+dist/
+
+# Common third-party / C-binding build artifacts (e.g., VMA, GLFW)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
